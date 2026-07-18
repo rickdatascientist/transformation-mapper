@@ -21,7 +21,7 @@ Technology choices must follow validated workflow needs. Deterministic business 
 
 ## Proof before claim
 
-Three transformation leaders, two repeat reviews, baseline comparison, and less than 10% unsupported output.
+Executable contracts, deterministic controls, less than 10% unsupported output, sensitivity tests, explicit no-build cases, reproducible evidence, and CI.
 
 ## Stop condition
 

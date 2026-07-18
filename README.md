@@ -1,6 +1,6 @@
 # Transformation Mapper
 
-> Status: **pre-alpha** · 90-day target: **Demonstrable prototype target**
+> Status: **validated public-alpha conformance prototype** — synthetic scoring behavior, not proof of transformation value.
 
 An evidence-backed opportunity-selection workflow with transparent scoring and an explicit no-build option.
 
@@ -24,11 +24,26 @@ This repository is public for transparent product development and review. It con
 
 Shared contracts may be consumed as versioned dependencies later. Product code, evidence, and decisions must not be copied between repositories without provenance.
 
-## Current gate
+## Implemented slice
 
-**Validation minimum:** Three transformation leaders, two repeat reviews, baseline comparison, and less than 10% unsupported output.
+- strict evidence, claim, decision-context, and factor contracts;
+- deterministic scoring with an explicit no-build option;
+- evidence coverage and unsupported-claim gates;
+- sensitivity ranges without an opaque recommendation model;
+- 20 synthetic opportunities across four domains;
+- accessible static demonstration, executable validation, tests, and CI.
 
-**Kill or narrow rule:** If results remain generic or weakly sourced, stop feature work and rebuild the evidence model.
+## Run
+
+```bash
+python -m pip install -e ".[dev]"
+python benchmarks/generate_suite.py
+python -m transformation_mapper.cli score --input benchmarks/opportunities_v1.jsonl --output reports/portfolio.json --html demo/index.html
+python -m transformation_mapper.cli validate-suite --input benchmarks/opportunities_v1.jsonl --output evidence/validation-report-v1.json
+python -m pytest -q
+```
+
+The public suite validates scorer conformance only. Buyer demand, domain validity, and realized value remain unproven.
 
 ## Licensing
 

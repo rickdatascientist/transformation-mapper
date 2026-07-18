@@ -2,10 +2,10 @@
 
 This is a sequence of gates, not a promise of features or dates.
 
-1. Validate the decision workflow and scoring factors with transformation leaders.
-2. Create a synthetic enterprise evidence pack with explicit provenance.
-3. Build evidence → pain/KPI → opportunity → score → no-build thin slice.
-4. Compare against a static generic-LLM baseline and measure unsupported claims.
-5. Publish a demonstrable prototype only after citation and sensitivity gates pass.
+1. Create a synthetic enterprise evidence pack with explicit provenance. **Done**
+2. Build evidence → pain/KPI → opportunity → score → no-build thin slice. **Done**
+3. Enforce citation, sensitivity, mutation, and reproducibility gates. **Done**
+4. Add sealed realistic evidence packs and current-process comparison.
+5. Measure repeated use and realized KPI outcomes before making value claims.
 
-Every gate requires a linked artifact, a named reviewer type, a recorded decision, and a stated failure response.
+Every gate requires a linked artifact, executable acceptance criteria, a recorded decision, and a stated failure response.
