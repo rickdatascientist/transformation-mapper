@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "transformation-mapper"
+version = "0.1.0"
+description = "Evidence-backed transformation opportunity scoring and no-build decisions"
+requires-python = ">=3.10"
+license = { text = "Proprietary - public review only" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest==9.1.1"]
+
+[project.scripts]
+transformation-mapper = "transformation_mapper.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]

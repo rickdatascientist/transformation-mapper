@@ -1,0 +1,64 @@
+{
+  "checks": [
+    {
+      "check_id": "TM01",
+      "evidence": {
+        "count": 20
+      },
+      "passed": true
+    },
+    {
+      "check_id": "TM02",
+      "evidence": {},
+      "passed": true
+    },
+    {
+      "check_id": "TM03",
+      "evidence": {
+        "opportunity_count": 20,
+        "recommendations": {
+          "BUILD": 6,
+          "NO_BUILD": 8,
+          "PARTNER": 4,
+          "PILOT": 2
+        },
+        "unsupported_claim_rate": "0"
+      },
+      "passed": true
+    },
+    {
+      "check_id": "TM04",
+      "evidence": {
+        "no_build_count": 8
+      },
+      "passed": true
+    },
+    {
+      "check_id": "TM05",
+      "evidence": {},
+      "passed": true
+    },
+    {
+      "check_id": "TM06",
+      "evidence": {},
+      "passed": true
+    },
+    {
+      "check_id": "TM07",
+      "evidence": {},
+      "passed": true
+    },
+    {
+      "check_id": "TM08",
+      "evidence": {
+        "no_build_is_explicit": true
+      },
+      "passed": true
+    }
+  ],
+  "claim_boundary": "Does not establish buyer demand, domain representativeness, or realized transformation value.",
+  "passed": true,
+  "schema_version": "1.0",
+  "suite_sha256": "49b23b013ba1a00295918c6382cdbfcb17edf6a074b0451278f1aeebd85798c7",
+  "validation_target": "transformation scoring conformance suite"
+}
